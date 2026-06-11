@@ -29,7 +29,9 @@ function Contact() {
 
           <div className="mt-10">
             <a
-              href="#"
+              href="/cv/Dheka-Firmansyah-resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="
                 bg-cyan-500
                 hover:bg-cyan-600
