@@ -14,7 +14,7 @@ function Projects() {
       desc: "Sistem monitoring perangkat IoT secara real-time menggunakan sensor, MQTT, dan dashboard web.",
       tech: ["IoT", "MQTT", "Dashboard"],
       status: "Selesai",
-      link: "#",
+      link: "https://github.com/Pluetaji/IOT_Smart-greenhouse",
     },
     {
       number: "03",
@@ -22,7 +22,7 @@ function Projects() {
       desc: "Sistem rekomendasi produk menggunakan Machine Learning dan Collaborative Filtering.",
       tech: ["Python", "Pandas", "Scikit-Learn"],
       status: "Selesai",
-      link: "#",
+      link: "https://github.com/Pluetaji/project_recommendation",
     },
     {
       number: "04",
